@@ -74,4 +74,4 @@ s2 = A[1]*B[0] + B[1]*C[0] + C[1]* D[0] + D[1]*A[0]
 aire = abs(s1 - s2) / 2
 
 print("\nQ6 : Aire de la surface de ABCD ")
-print("Aire de la surface du parrallélogramme :", round(aire,2))
+print("Aire de la surface du parrallélogramme :", round(aire,2))# Revise le Jour 3
